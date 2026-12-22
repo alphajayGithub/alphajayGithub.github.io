@@ -3,6 +3,10 @@ layout: default
 ---
 
 # QuickLinks
+
+## links
+[Garden.forestry.md]([https://yueshen-garden.forestry.md  "Garden.forestry.md")： Obsidian 同步的 links
+
 ## Project
 
 [CleanMind](http://gtd.alphajay.online "Clean Mind")： [Docs](http://docs.alphajay.online) online
